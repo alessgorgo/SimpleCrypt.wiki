@@ -4,7 +4,6 @@
 <a href="https://github.com/alessgorgo/SimpleCrypt/blob/SimpleCrypt-log/LICENSE"><img src="https://img.shields.io/badge/MIT%20License-606060" alt="License" /></a>
 <a href="https://github.com/alessgorgo/SimpleCrypt/stargazers"><img src="https://img.shields.io/github/stars/alessgorgo/SimpleCrypt?color=gray&logo=github" alt="Github star" /></a> <br>
   
-# Documentation
 ## Overview
 **SimpleCrypt** is a lightweight terminal-based tool for encrypting and decrypting files and directories using **AES-256** encryption. Packaged as a shell script (`simplecrypt.sh`), it offers a simple and secure method for protecting sensitive data directly from the command line. With password-based encryption using **Argon2id** for enhanced security, user-friendly logging, backup functionalities, and customizable options, SimpleCrypt simplifies the management of your data security.
 
